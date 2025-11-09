@@ -1,0 +1,98 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+.body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(0, 0, 36);
+}
+.cont{
+    height: 80vmin;
+    width: 65vmin;
+    background-color: rgb(1, 2, 58);
+    border-radius: .5rem;
+    box-shadow: 0 0 40px 3px blue;
+}
+.input-div{
+    height: 20%;
+    width: 100%;
+    padding: 1rem;
+    /* background-color: aqua; */
+}
+.input{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(0, 0, 39);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.4rem;
+    border: none;
+    border-radius: .2rem;
+    outline: none;
+    color: white;
+    padding: 1rem;
+    text-align: end;
+}
+.main-div{
+    height: 80%;
+    width: 100%;
+    padding: 1rem;
+    /* background-color: aqua; */
+}
+.btn-div{
+    height: 20%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.btn{
+    height: 80%;
+    width: 22%;
+    background-color: rgb(0, 0, 39);
+    border: none;
+    border-radius: .2rem;
+    color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 900;
+    font-size: 1.2rem;
+    
+}
+.btn:active{
+    animation: click 1s ease-in 1 normal;
+}
+
+@keyframes click{
+    0%{
+        background-color: rgb(0, 0, 36);
+    }
+    100%{
+        background-color: white;
+    }
+}
+.zerobtn{
+    width: 49%;
+}
+.btn:hover{
+    border: 1px solid rgb(4, 248, 4);
+    box-shadow: 0 0 20px 1px rgb(1, 250, 1);
+}
+.oprbtn{
+    color: aqua
+}
+.oprbtn:hover{
+    border: 1px solid aqua;
+    box-shadow: 0 0 20px 1px aqua;
+}
+.delbtn{
+    color: red;
+}
+.delbtn:hover{
+    border: 1px solid red;
+    box-shadow: 0 0 20px 2px red;
+}
